@@ -1,8 +1,12 @@
 {
-  "name": "all-goblins-have-names-reborn",
-  "title": "All Goblins Have Names Reborn",
+  "name": "all-goblins-still-have-names",
+  "title": "All Goblins Still Have Names",
   "description": "Use a rolltable as the display name for a token. New tokens get a random name.",
   "authors": [
+    {
+      "name": "Rob",
+      "discord": "rhlowe"
+    },
     {
       "name": "Gandamir",
       "discord": "gandamir"
@@ -16,18 +20,18 @@
       "discord": "Cattegy#7436"
     }
   ],
-  "version": "3.0.0",
+  "version": "4.0.0",
   "compatibility": {
-    "minimum": "11",
-    "verified": "11"
+    "minimum": "12",
+    "verified": "12"
   },
   "esmodules": [ "scripts/index.js" ],
-  "url": "https://github.com/mnoreke/all-goblins-have-names",
+  "url": "https://github.com/rhlowe/all-goblins-have-names",
   "readme": "README.md",
   "license": "LICENSE",
-  "bugs": "https://github.com/mnoreke/all-goblins-have-names/issues",
-  "download": "https://github.com/mnoreke/all-goblins-have-names/releases/latest/download/module.zip",
-  "manifest": "https://github.com/mnoreke/all-goblins-have-names/releases/latest/download/module.json",
+  "bugs": "https://github.com/rhlowe/all-goblins-have-names/issues",
+  "download": "https://github.com/rhlowe/all-goblins-have-names/releases/latest/download/module.zip",
+  "manifest": "https://github.com/rhlowe/all-goblins-have-names/releases/latest/download/module.json",
   "flags": {
     "allowBugReporter": true
   }
